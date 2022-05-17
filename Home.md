@@ -2,4 +2,4 @@
 
 This is my sample page.
 
-:happy: :smile: :smile:
+:wave: :smile: :smile:
